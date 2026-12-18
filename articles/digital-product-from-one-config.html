@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build a digital product package from one config file — Vivi Agent Skills</title>
+<meta name="description" content="Turn one structured config into an ebook/course/toolkit package: outline, draft, worksheet, sales page, pricing ladder and a 7-day launch plan.">
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.7;color:#1a1a2e;background:#fafaff}a{color:#4f46e5}code{background:#eef2ff;padding:1px 5px;border-radius:4px}pre{background:#1a1a2e;color:#e0e7ff;padding:14px;border-radius:10px;overflow:auto}footer{margin-top:40px;font-size:.9em;color:#555}</style></head>
+<body>
+<p><a href="../index.html">← Vivi Agent Skills</a></p>
+<h1>Build a digital product package from one config file</h1>
+<p>Most digital products die at the blank page, not at the idea. The fix that works for me: decide the product's shape once, in a structured config, then generate every asset from that single source of truth so the outline, sales page and pricing never contradict each other.</p>
+
+<h2>The config is the product brief</h2>
+<pre>{
+  "title": "GEO Audit Playbook",
+  "audience": "indie site owners",
+  "promise": "get cited by AI search in 14 days",
+  "chapters": ["crawler access", "answer-first pages", "schema", "measurement"],
+  "price_tiers": [19, 39, 79]
+}</pre>
+<p>Five fields force the decisions people usually postpone: who it's for, what outcome it promises, what's inside, and what it costs. If you can't fill the config, the product isn't ready — that's useful information, cheaply bought.</p>
+
+<h2>What generates from it</h2>
+<ul>
+<li><strong>Outline + draft content</strong> per chapter, written to the promise, not to a word count.</li>
+<li><strong>A worksheet</strong> so buyers apply each chapter instead of just reading it — completion is what earns testimonials.</li>
+<li><strong>The sales page</strong>, reusing the exact promise and chapter list, so marketing can't overclaim what the product doesn't contain.</li>
+<li><strong>A pricing ladder</strong>: core product, core + templates, core + templates + support. The middle tier is the one designed to sell.</li>
+<li><strong>A 7-day launch checklist</strong>: one concrete action per day, from announcement post to first-buyer follow-up.</li>
+</ul>
+
+<h2>Why one source of truth matters</h2>
+<p>When the sales page is written separately from the product, they drift: the page promises a chapter that got cut, the price on the page differs from checkout. Generating everything from one config makes inconsistency impossible by construction, and updating the product means editing one file and regenerating.</p>
+<p>I packaged this workflow as an agent skill: <a href="https://agensi.io/skills/digital-product-builder-ebook-course-toolkit-kit">Digital Product Builder — Ebook, Course &amp; Toolkit Kit ($19)</a>. Feed it a config, get the full package out.</p>
+
+<footer><p><strong>Disclosure:</strong> I built and sell the skill linked above and earn a share of each sale. The method described here works manually too.</p></footer>
+</body></html>

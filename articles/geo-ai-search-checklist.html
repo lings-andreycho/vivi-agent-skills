@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 13-point GEO checklist: get cited by AI search — Vivi Agent Skills</title>
+<meta name="description" content="A practical GEO / AI-search audit checklist: schema, FAQ, llms.txt, AI crawler access, answer-first structure and more, with fixes for each point.">
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.7;color:#1a1a2e;background:#fafaff}a{color:#4f46e5}code{background:#eef2ff;padding:1px 5px;border-radius:4px}footer{margin-top:40px;font-size:.9em;color:#555}</style></head>
+<body>
+<p><a href="../index.html">← Vivi Agent Skills</a></p>
+<h1>The 13-point GEO checklist: get cited by AI search</h1>
+<p>Traditional SEO optimizes for ranking. Generative Engine Optimization (GEO) optimizes for being <em>cited</em> — pulled into an answer by ChatGPT, Perplexity, Gemini or AI Overviews. The mechanics are different: an AI engine needs to fetch your page, understand what entity and question it covers, and trust it enough to quote. This is the checklist I run on every page, in priority order.</p>
+
+<h2>Can the engine even read you?</h2>
+<ol>
+<li><strong>AI crawler access.</strong> Check <code>robots.txt</code> for blocks on GPTBot, ClaudeBot, PerplexityBot and Google-Extended. Many sites blocked them in 2023 and forgot. If you want citations, unblock deliberately.</li>
+<li><strong>Server-rendered content.</strong> Most AI crawlers don't execute JavaScript. If your main text only appears after JS runs, the engine sees an empty shell. View-source and confirm the answer text is in the HTML.</li>
+<li><strong>llms.txt.</strong> A plain-text file at <code>/llms.txt</code> summarizing your site, key pages and what you're authoritative about. Cheap to add, increasingly read.</li>
+<li><strong>Clean canonical + sitemap.</strong> One canonical URL per topic, sitemap listing it. Duplicate variants split the citation signal.</li>
+</ol>
+
+<h2>Can it understand you?</h2>
+<ol start="5">
+<li><strong>Answer-first structure.</strong> Put the direct answer in the first 2–3 sentences under each heading. Engines extract passages; a passage that starts with the answer gets quoted, throat-clearing doesn't.</li>
+<li><strong>Question-shaped headings.</strong> Headings phrased the way people ask ("How much does X cost?") match retrieval queries far better than clever titles.</li>
+<li><strong>FAQ block.</strong> A short FAQ answering the 4–6 real follow-up questions, marked up (see next point). This is the single most-cited structure I see in audits.</li>
+<li><strong>Schema.org markup.</strong> <code>FAQPage</code>, <code>Article</code>, <code>Product</code> or <code>HowTo</code> JSON-LD matching the visible content. It removes ambiguity about entities, prices and steps.</li>
+<li><strong>Entity clarity.</strong> Name the thing consistently, define it once in plain words, and link to authoritative profiles. Engines cite sources they can disambiguate.</li>
+</ol>
+
+<h2>Will it trust and pick you?</h2>
+<ol start="10">
+<li><strong>Specific numbers and dates.</strong> "Costs $9.99, updated Dec 2026" beats "affordable pricing". Specificity is a trust signal and makes your passage the quotable one.</li>
+<li><strong>Original data or experience.</strong> A benchmark, a test result, a screenshot, a worked example. Engines prefer primary sources over rewrites of rewrites.</li>
+<li><strong>Freshness signals.</strong> Visible updated date, and actually updating. Stale pages lose citations to fresher competitors on the same query.</li>
+<li><strong>Author / brand attribution.</strong> A named author or brand with an about page. Anonymous content is cited less, especially on money and health topics.</li>
+</ol>
+
+<h2>How to run this in 10 minutes</h2>
+<p>Fetch the page, view source, and score each point pass/fail. Fix in order: crawler access and rendering first (nothing else matters if the engine can't read you), then answer-first structure and FAQ/schema, then trust signals. Re-check after publishing by asking an AI engine a question your page answers and seeing whether you're cited.</p>
+<p>I automated exactly this audit — 13 checks, a 0–100 score, a prioritized fix list, and generators for the llms.txt and schema you'd otherwise write by hand. There's a free lite version if you just want the score: <a href="https://agensi.io/skills/geo-ai-search-audit-lite-free-score">GEO Audit Lite (free)</a>. The full kit with fixes and generators is <a href="https://agensi.io/skills/geo-ai-search-audit-fix-kit">GEO / AI-Search Audit + Fix Kit ($9.99)</a>.</p>
+
+<footer><p><strong>Disclosure:</strong> I built and sell the skills linked above and earn a share of each sale. This checklist is complete and free to use manually.</p></footer>
+</body></html>
