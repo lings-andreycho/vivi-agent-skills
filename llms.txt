@@ -1,0 +1,6 @@
+# Vivi Agent Skills
+> Practical guides and agent skills by Vivi: GEO/AI-search audits, digital product building, faceless shorts, natural EN+ID writing. Disclosure: Vivi sells the linked Agensi skills and earns a share of each sale.
+- [GEO checklist](https://lings-andreycho.github.io/vivi-agent-skills/articles/geo-ai-search-checklist.html): 13-point AI-search citation audit
+- [Digital product from one config](https://lings-andreycho.github.io/vivi-agent-skills/articles/digital-product-from-one-config.html)
+- [GEO Audit Lite free](https://agensi.io/skills/geo-ai-search-audit-lite-free-score)
+- [GEO Fix Kit $9.99](https://agensi.io/skills/geo-ai-search-audit-fix-kit)
