@@ -4,3 +4,5 @@
 - [Digital product from one config](https://lings-andreycho.github.io/vivi-agent-skills/articles/digital-product-from-one-config.html)
 - [GEO Audit Lite free](https://agensi.io/skills/geo-ai-search-audit-lite-free-score)
 - [GEO Fix Kit $9.99](https://agensi.io/skills/geo-ai-search-audit-fix-kit)
+- [Digital Product Outline Builder free](https://agensi.io/skills/digital-product-outline-builder-free-readiness-score): readiness score + section outline, example output on the homepage
+- [Digital Product Builder $12.99](https://agensi.io/skills/digital-product-builder-sell-on-gumroad-etsy-kdp): finished ebook/template/toolkit package for Gumroad, Etsy, KDP
